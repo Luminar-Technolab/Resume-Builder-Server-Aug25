@@ -1,0 +1,60 @@
+{
+  "resumes": [
+    {
+      "id": "fe06",
+      "fullName": "Max Miller",
+      "jobTitle": "Full Stack Developer",
+      "location": "Bangalore, India",
+      "email": "soniageorge.dev@example.com",
+      "phone": "+91 98765 43210",
+      "github": "https://github.com/soniageorge",
+      "linkedin": "https://www.linkedin.com/in/soniageorge",
+      "portfolio": "https://soniageorge-portfolio.vercel.app",
+      "course": "B.Tech in Computer Science",
+      "college": "St. Joseph’s College of Engineering",
+      "university": "Anna University",
+      "passoutYear": "2023",
+      "jobType": "Full-time",
+      "company": "TechNova Solutions Pvt. Ltd",
+      "cLocation": "Bangalore, India",
+      "duration": "Aug 2023 - Present",
+      "skills": [
+        "NODE JS",
+        "REACT",
+        "MONGO DB",
+        "EXPRESS",
+        "SQL",
+        "ANGULAR"
+      ],
+      "summary": "Motivated Full Stack Developer with hands-on experience in building responsive web applications using HTML, CSS, JavaScript, React, and Node.js. Proficient in RESTful API integration, version control (Git), and database management (MySQL, MongoDB). Passionate about learning new technologies and delivering clean, efficient code to solve real-world problems. "
+    },
+    {
+      "id": "e423",
+      "fullName": "Aarav Sharma",
+      "jobTitle": "Frontend Developer",
+      "location": "Pune, India",
+      "email": "aaravsharma.dev@example.com",
+      "phone": "+91 98230 76543",
+      "github": "https://github.com/aaravsharma",
+      "linkedin": "https://www.linkedin.com/in/aaravsharma",
+      "portfolio": "https://aaravsharma-portfolio.vercel.app",
+      "course": "B.Tech in Information Technology",
+      "college": "MIT College of Engineering",
+      "university": "Savitribai Phule Pune University",
+      "passoutYear": "2022",
+      "jobType": "Full-time",
+      "company": "PixelWave Technologies",
+      "cLocation": "Pune, India",
+      "duration": "Jan 2023 - Present",
+      "skills": [
+        "REACT",
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "TAILWIND CSS"
+      ],
+      "summary": "Creative Frontend Developer with strong experience in building scalable web applications and interactive UI components. Passionate about crafting responsive designs and optimizing user experience using React and modern JavaScript frameworks."
+    }
+  ],
+  "history": []
+}
